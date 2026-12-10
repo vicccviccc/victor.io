@@ -70,3 +70,26 @@ girar.addEventListener("click",()=>{
     girar.setAttribute("aria-pressed",String(girando));
     girar.textContent=girando?"Parar disco":"Girar disco";
 });
+
+const proxima=document.querySelector(".proxima-faixa");
+const discoFaixa=document.querySelector(".disco-faixa");
+const selo=document.querySelector(".selo-disco");
+let selecionada=-1;
+function selecionarCapa(indice){
+    selecionada=(indice+faixas.length)%faixas.length;
+    const faixa=faixas[selecionada];
+    const arte=faixa.querySelector("img");
+    const img=document.createElement("img");
+    img.src=arte.src;img.alt="";img.width=120;img.height=120;
+    selo.replaceChildren(img);
+    discoFaixa.textContent=faixa.querySelector(".faixa-titulo").textContent+" / "+faixa.querySelector(".faixa-info>span").textContent;
+    discoFaixa.hidden=false;
+    const encarte=document.getElementById(faixa.dataset.track);
+    document.documentElement.style.setProperty("--accent",encarte.style.getPropertyValue("--faixa-cor"));
+    faixas.forEach(f=>f.classList.toggle("faixa-selecionada",f===faixa));
+}
+proxima.hidden=false;
+proxima.addEventListener("click",()=>selecionarCapa(selecionada+1));
+faixas.forEach((faixa,i)=>{
+    faixa.querySelector(".faixa-titulo").addEventListener("click",()=>selecionarCapa(i));
+});
