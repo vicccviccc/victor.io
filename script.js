@@ -111,3 +111,10 @@ movimento.hidden=false;
 movimento.addEventListener("click",()=>{pausa=!pausa;try{localStorage.setItem("victor-movimento",pausa?"pausado":"ativo");}catch(_){}atualizarMovimento();});
 sistema.addEventListener?.("change",atualizarMovimento);
 atualizarMovimento();
+
+if("IntersectionObserver" in window){
+    const observador=new IntersectionObserver(registros=>{
+        registros.forEach(r=>{if(r.isIntersecting){if(!pausa&&!sistema.matches)r.target.classList.add("revelado");observador.unobserve(r.target);}});
+    },{threshold:.1});
+    document.querySelectorAll(".secao-cab,.encarte,.tabela-scroll").forEach(el=>observador.observe(el));
+}
