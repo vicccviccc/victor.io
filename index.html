@@ -7,6 +7,7 @@
     <meta name="theme-color" content="#151416">
     <title>Catálogo de Músicas Favoritas</title>
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
     <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
@@ -27,6 +28,12 @@
         <div class="faixa-meta"><div class="wrap"><span>05 FAIXAS</span><span>1983 — 2024</span><span>SELEÇÃO PESSOAL</span></div></div>
         <section class="wrap secao" id="colecao" aria-labelledby="colecao-titulo">
             <div class="secao-cab"><div><p class="rotulo">01 / COLEÇÃO</p><h2 id="colecao-titulo">Na minha playlist</h2></div><p>Escolha uma faixa para conhecer a música.</p></div>
+            <div class="filtros" hidden>
+                <div class="busca"><label for="busca">Buscar faixa ou artista</label><input id="busca" type="search" placeholder="Buscar na coleção..." autocomplete="off"></div>
+                <div><label for="genero">Gênero</label><select id="genero"><option value="">Todos</option><option>Rock / Metal Alternativo</option><option>New Wave / Rock</option><option>Indie / Lo-fi</option><option>Rap Geek</option><option>Indie Pop</option></select></div>
+                <div><label for="ordem">Ordenar por</label><select id="ordem"><option value="original">Ordem original</option><option value="nome">Nome (A–Z)</option><option value="antiga">Mais antigas</option><option value="recente">Mais recentes</option></select></div>
+            </div>
+            <p class="resultado" id="resultado" role="status" hidden></p>
             <ul class="faixas">
                 <li class="faixa" data-track="pain" data-genre="Rock / Metal Alternativo" data-year="2006">
                     <span class="numero" aria-hidden="true">01</span>
@@ -64,6 +71,7 @@
                     <a class="link-ouvir" href="https://open.spotify.com/intl-pt/track/2qpacEyFxmbxCpIEqZkqvC" target="_blank" rel="noopener noreferrer" aria-label="Ouvir You Are The Right One no Spotify (nova aba)">↗ <span>Spotify</span></a>
                 </li>
             </ul>
+            <div class="sem-faixas" hidden><p>Nenhuma faixa encontrada.</p><button class="btn" type="button" id="limpar">Limpar filtros</button></div>
         </section>
         <section class="wrap secao" id="ficha" aria-labelledby="ficha-titulo">
             <div class="secao-cab"><div><p class="rotulo">02 / INFORMAÇÕES</p><h2 id="ficha-titulo">Ficha técnica</h2></div></div>
