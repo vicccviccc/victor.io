@@ -1,5 +1,12 @@
 "use strict";
 // Busca local: não consulta serviços externos nem envia dados.
+// Capas externas podem ficar indisponíveis: usa uma arte local neutra.
+function capaReserva(img){
+    const falhou=()=>{if(!img.dataset.reserva){img.dataset.reserva="true";img.src="assets/disco.svg";}};
+    img.addEventListener("error",falhou);
+    if(img.complete&&!img.naturalWidth) falhou();
+}
+document.querySelectorAll(".faixa img,.capa-encarte img").forEach(capaReserva);
 const lista = document.querySelector(".faixas");
 const faixas = [...lista.querySelectorAll(".faixa")];
 const busca = document.querySelector("#busca");
@@ -83,7 +90,7 @@ function selecionarCapa(indice){
     const faixa=faixas[selecionada];
     const arte=faixa.querySelector("img");
     const img=document.createElement("img");
-    img.src=arte.src;img.alt="";img.width=120;img.height=120;
+    img.alt="";img.width=120;img.height=120;img.src=arte.src;capaReserva(img);
     selo.replaceChildren(img);
     discoFaixa.textContent=faixa.querySelector(".faixa-titulo").textContent+" / "+faixa.querySelector(".faixa-info>span").textContent;
     discoFaixa.hidden=false;
