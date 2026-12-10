@@ -118,3 +118,18 @@ if("IntersectionObserver" in window){
     },{threshold:.1});
     document.querySelectorAll(".secao-cab,.encarte,.tabela-scroll").forEach(el=>observador.observe(el));
 }
+
+const barra=document.querySelector(".progresso span");
+const topo=document.querySelector(".topo");
+const navLinks=[...topo.querySelectorAll("nav a")];
+let frame=0;
+function progresso(){
+    frame=0;
+    const max=document.documentElement.scrollHeight-innerHeight;
+    barra.style.transform="scaleX("+(max>0?Math.min(1,Math.max(0,scrollY/max)):0)+")";
+    let atual=null;
+    for(const link of navLinks){const secao=document.querySelector(link.getAttribute("href"));if(secao.getBoundingClientRect().top<=topo.offsetHeight+30)atual=link;}
+    navLinks.forEach(link=>{if(link===atual)link.setAttribute("aria-current","location");else link.removeAttribute("aria-current");});
+}
+function agendar(){if(!frame)frame=requestAnimationFrame(progresso);}
+addEventListener("scroll",agendar,{passive:true});addEventListener("resize",agendar,{passive:true});addEventListener("load",agendar);agendar();
