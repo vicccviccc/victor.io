@@ -7,6 +7,18 @@ const genero = document.querySelector("#genero");
 const ordem = document.querySelector("#ordem");
 const resultado = document.querySelector("#resultado");
 const vazio = document.querySelector(".sem-faixas");
+const soFavoritos = document.querySelector("#so-favoritos");
+let favoritos = new Set();
+try {const salvos = JSON.parse(localStorage.getItem("victor-favoritas") || "[]");if(Array.isArray(salvos)) favoritos = new Set(salvos.filter(id=>faixas.some(f=>f.dataset.track===id)));} catch (_) {}
+function atualizarFavoritos(){
+    faixas.forEach(faixa=>{
+        const botao=faixa.querySelector(".favoritar");
+        const ativa=favoritos.has(faixa.dataset.track);
+        botao.setAttribute("aria-pressed",String(ativa));
+        botao.setAttribute("aria-label",(ativa?"Remover dos favoritos: ":"Favoritar: ")+faixa.querySelector(".faixa-titulo").textContent);
+        botao.firstElementChild.textContent=ativa?"♥":"♡";
+    });
+}
 const normalizar = texto => texto.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().trim();
 function filtrar() {
     const termo = normalizar(busca.value);
@@ -19,7 +31,7 @@ function filtrar() {
         return faixas.indexOf(a)-faixas.indexOf(b);
     });
     ordenadas.forEach(faixa => {
-        const corresponde = normalizar(faixa.querySelector(".faixa-info").textContent).includes(termo) && (!genero.value || faixa.dataset.genre === genero.value);
+        const corresponde = normalizar(faixa.querySelector(".faixa-info").textContent).includes(termo) && (!genero.value || faixa.dataset.genre === genero.value) && (!soFavoritos.checked || favoritos.has(faixa.dataset.track));
         faixa.hidden = !corresponde;
         if (corresponde) quantidade++;
         lista.append(faixa);
@@ -30,7 +42,22 @@ function filtrar() {
 busca.addEventListener("input",filtrar);
 genero.addEventListener("change",filtrar);
 ordem.addEventListener("change",filtrar);
-document.querySelector("#limpar").addEventListener("click",() => {busca.value="";genero.value="";ordem.value="original";filtrar();busca.focus();});
+document.querySelector("#limpar").addEventListener("click",() => {busca.value="";genero.value="";ordem.value="original";soFavoritos.checked=false;filtrar();busca.focus();});
 document.querySelector(".filtros").hidden = false;
 resultado.hidden = false;
 filtrar();
+
+soFavoritos.addEventListener("change",filtrar);
+document.querySelector(".favoritos-filtro").hidden=false;
+faixas.forEach(faixa=>{
+    const botao=faixa.querySelector(".favoritar");
+    botao.hidden=false;
+    botao.addEventListener("click",()=>{
+        const id=faixa.dataset.track;
+        if(favoritos.has(id)) favoritos.delete(id);else favoritos.add(id);
+        try{localStorage.setItem("victor-favoritas",JSON.stringify([...favoritos]));}catch(_){}
+        atualizarFavoritos();filtrar();
+        if(faixa.hidden) soFavoritos.focus();
+    });
+});
+atualizarFavoritos();

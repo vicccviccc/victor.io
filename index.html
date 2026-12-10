@@ -33,42 +33,42 @@
                 <div><label for="genero">Gênero</label><select id="genero"><option value="">Todos</option><option>Rock / Metal Alternativo</option><option>New Wave / Rock</option><option>Indie / Lo-fi</option><option>Rap Geek</option><option>Indie Pop</option></select></div>
                 <div><label for="ordem">Ordenar por</label><select id="ordem"><option value="original">Ordem original</option><option value="nome">Nome (A–Z)</option><option value="antiga">Mais antigas</option><option value="recente">Mais recentes</option><option value="artista">Artista (A–Z)</option></select></div>
             </div>
-            <p class="resultado" id="resultado" role="status" hidden></p>
+            <div class="ferramentas-faixas"><p class="resultado" id="resultado" role="status" hidden></p><label class="favoritos-filtro" hidden><input type="checkbox" id="so-favoritos"> Só favoritas</label></div>
             <ul class="faixas">
                 <li class="faixa" data-track="pain" data-genre="Rock / Metal Alternativo" data-year="2006">
                     <span class="numero" aria-hidden="true">01</span>
                     <img src="https://cdn-images.dzcdn.net/images/cover/2bda9b70f023c72f8afa9e3e673abeb4/1900x1900-000000-80-0-0.jpg" alt="Capa da música Pain da banda Three Days Grace" width="300" height="300" loading="lazy" decoding="async">
                     <div class="faixa-info"><a class="faixa-titulo" href="#pain">Pain</a><span>Three Days Grace</span></div>
                     <span class="faixa-genero">Rock / Metal Alternativo</span><span class="faixa-ano">2006</span>
-                    <a class="link-ouvir" href="https://open.spotify.com/intl-pt/track/5PZ2cqh9Yem2g6cTSOLllz" target="_blank" rel="noopener noreferrer" aria-label="Ouvir Pain no Spotify (nova aba)">↗ <span>Spotify</span></a>
+                    <div class="faixa-acoes"><a class="link-ouvir" href="https://open.spotify.com/intl-pt/track/5PZ2cqh9Yem2g6cTSOLllz" target="_blank" rel="noopener noreferrer" aria-label="Ouvir Pain no Spotify (nova aba)">↗ <span>Spotify</span></a><button class="favoritar" type="button" aria-pressed="false" hidden><span aria-hidden="true">♡</span></button></div>
                 </li>
                 <li class="faixa" data-track="eyes-without-a-face" data-genre="New Wave / Rock" data-year="1983">
                     <span class="numero" aria-hidden="true">02</span>
                     <img src="https://i.scdn.co/image/ab67616d0000b273ea07dca8b4ca808c1e5b17fb" alt="Capa do álbum Rebel Yell do cantor Billy Idol" width="300" height="300" loading="lazy" decoding="async">
                     <div class="faixa-info"><a class="faixa-titulo" href="#eyes-without-a-face">Eyes Without A Face</a><span>Billy Idol</span></div>
                     <span class="faixa-genero">New Wave / Rock</span><span class="faixa-ano">1983</span>
-                    <a class="link-ouvir" href="https://open.spotify.com/track/0pUVeEgZuNyFzIMKp67RbS" target="_blank" rel="noopener noreferrer" aria-label="Ouvir Eyes Without A Face no Spotify (nova aba)">↗ <span>Spotify</span></a>
+                    <div class="faixa-acoes"><a class="link-ouvir" href="https://open.spotify.com/track/0pUVeEgZuNyFzIMKp67RbS" target="_blank" rel="noopener noreferrer" aria-label="Ouvir Eyes Without A Face no Spotify (nova aba)">↗ <span>Spotify</span></a><button class="favoritar" type="button" aria-pressed="false" hidden><span aria-hidden="true">♡</span></button></div>
                 </li>
                 <li class="faixa" data-track="unknown-feelings" data-genre="Indie / Lo-fi" data-year="2024">
                     <span class="numero" aria-hidden="true">03</span>
                     <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_mVdPfkRL0ae5vrbKhUuhPd67fo8fEnx_GA&s" alt="Capa da música unknown feelings do artista Novulent" width="300" height="300" loading="lazy" decoding="async">
                     <div class="faixa-info"><a class="faixa-titulo" href="#unknown-feelings">unknown feelings</a><span>Novulent</span></div>
                     <span class="faixa-genero">Indie / Lo-fi</span><span class="faixa-ano">2024</span>
-                    <a class="link-ouvir" href="https://open.spotify.com/intl-pt/track/4zyHmSSneytuFEdU2TbU7w" target="_blank" rel="noopener noreferrer" aria-label="Ouvir unknown feelings no Spotify (nova aba)">↗ <span>Spotify</span></a>
+                    <div class="faixa-acoes"><a class="link-ouvir" href="https://open.spotify.com/intl-pt/track/4zyHmSSneytuFEdU2TbU7w" target="_blank" rel="noopener noreferrer" aria-label="Ouvir unknown feelings no Spotify (nova aba)">↗ <span>Spotify</span></a><button class="favoritar" type="button" aria-pressed="false" hidden><span aria-hidden="true">♡</span></button></div>
                 </li>
                 <li class="faixa" data-track="cicatriz" data-genre="Rap Geek" data-year="2023">
                     <span class="numero" aria-hidden="true">04</span>
                     <img src="https://cdn-images.dzcdn.net/images/cover/b96d8febba914a0ff869aa3ac1e2445e/0x1900-000000-80-0-0.jpg" alt="Capa oficial da música Cicatriz" width="300" height="300" loading="lazy" decoding="async">
                     <div class="faixa-info"><a class="faixa-titulo" href="#cicatriz">Cicatriz</a><span>Enygma</span></div>
                     <span class="faixa-genero">Rap Geek</span><span class="faixa-ano">2023</span>
-                    <a class="link-ouvir" href="https://open.spotify.com/intl-pt/track/5T3sPLlsKgnyPlhiB2L2Gv" target="_blank" rel="noopener noreferrer" aria-label="Ouvir Cicatriz no Spotify (nova aba)">↗ <span>Spotify</span></a>
+                    <div class="faixa-acoes"><a class="link-ouvir" href="https://open.spotify.com/intl-pt/track/5T3sPLlsKgnyPlhiB2L2Gv" target="_blank" rel="noopener noreferrer" aria-label="Ouvir Cicatriz no Spotify (nova aba)">↗ <span>Spotify</span></a><button class="favoritar" type="button" aria-pressed="false" hidden><span aria-hidden="true">♡</span></button></div>
                 </li>
                 <li class="faixa" data-track="you-are-the-right-one" data-genre="Indie Pop" data-year="2015">
                     <span class="numero" aria-hidden="true">05</span>
                     <img src="https://i.scdn.co/image/ab67616d0000b2731192eb9f894b18f0de2682f1" alt="Capa do álbum Naked All The Time da banda Sports" width="300" height="300" loading="lazy" decoding="async">
                     <div class="faixa-info"><a class="faixa-titulo" href="#you-are-the-right-one">You Are The Right One</a><span>Sports</span></div>
                     <span class="faixa-genero">Indie Pop</span><span class="faixa-ano">2015</span>
-                    <a class="link-ouvir" href="https://open.spotify.com/intl-pt/track/2qpacEyFxmbxCpIEqZkqvC" target="_blank" rel="noopener noreferrer" aria-label="Ouvir You Are The Right One no Spotify (nova aba)">↗ <span>Spotify</span></a>
+                    <div class="faixa-acoes"><a class="link-ouvir" href="https://open.spotify.com/intl-pt/track/2qpacEyFxmbxCpIEqZkqvC" target="_blank" rel="noopener noreferrer" aria-label="Ouvir You Are The Right One no Spotify (nova aba)">↗ <span>Spotify</span></a><button class="favoritar" type="button" aria-pressed="false" hidden><span aria-hidden="true">♡</span></button></div>
                 </li>
             </ul>
             <div class="sem-faixas" hidden><p>Nenhuma faixa encontrada.</p><button class="btn" type="button" id="limpar">Limpar filtros</button></div>
