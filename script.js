@@ -93,3 +93,21 @@ proxima.addEventListener("click",()=>selecionarCapa(selecionada+1));
 faixas.forEach((faixa,i)=>{
     faixa.querySelector(".faixa-titulo").addEventListener("click",()=>selecionarCapa(i));
 });
+
+const movimento=document.querySelector(".movimento");
+const sistema=matchMedia("(prefers-reduced-motion: reduce)");
+let pausa=false;
+try{pausa=localStorage.getItem("victor-movimento")==="pausado";}catch(_){}
+function atualizarMovimento(){
+    const reduzir=pausa||sistema.matches;
+    document.documentElement.classList.toggle("sem-movimento",reduzir);
+    movimento.setAttribute("aria-pressed",String(reduzir));
+    movimento.textContent=sistema.matches?"Movimento reduzido":pausa?"Retomar animações":"Pausar animações";
+    movimento.disabled=sistema.matches;
+    girar.disabled=reduzir;
+    if(reduzir){disco.classList.remove("girando");girar.setAttribute("aria-pressed","false");girar.textContent="Girar disco";}
+}
+movimento.hidden=false;
+movimento.addEventListener("click",()=>{pausa=!pausa;try{localStorage.setItem("victor-movimento",pausa?"pausado":"ativo");}catch(_){}atualizarMovimento();});
+sistema.addEventListener?.("change",atualizarMovimento);
+atualizarMovimento();
