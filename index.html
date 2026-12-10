@@ -4,37 +4,81 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="Catálogo pessoal de músicas favoritas, com informações, análises e links para ouvir.">
+    <meta name="theme-color" content="#151416">
     <title>Catálogo de Músicas Favoritas</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <main>
-
-    <h1>Catálogo de Músicas Favoritas</h1>
-
-    <p>Bem-vindo ao meu catálogo musical. Este projeto foi desenvolvido com o objetivo de aplicar na prática a estruturação semântica do HTML, organizando informações detalhadas sobre algumas das minhas músicas favoritas.</p>
-    <p>Aqui você encontrará uma seleção de músicas que transitam por diferentes épocas e gêneros que eu escutei durante alguns anos e quis compartilhar por meio deste site. Explore a lista, os dados técnicos e as análises individuais abaixo.</p>
-
-    <!-- lista das musicas favoritas -->
-    <h2>Lista de Músicas</h2>
-    <ul>
-        <li><a href="#pain">Pain</a></li>
-        <li><a href="#eyes-without-a-face">Eyes Without A Face</a></li>
-        <li><a href="#unknown-feelings">unknown feelings</a></li>
-        <li><a href="#cicatriz">Cicatriz</a></li>
-        <li><a href="#you-are-the-right-one">You Are The Right One</a></li>
-    </ul>
-
-    <!-- tabela com as informacoes de cada musica -->
-    <h2>Informações Técnicas</h2>
-    <div class="tabela-scroll" role="region" aria-label="Informações técnicas das músicas" tabindex="0">
-    <table>
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+    <header class="topo" id="inicio">
+        <div class="wrap topo-in"><a class="marca" href="#inicio">V<span>.</span> / MÚSICA</a>
+        <nav aria-label="Navegação principal"><a href="#colecao">Coleção</a><a href="#ficha">Ficha técnica</a><a href="#analises">Análises</a></nav></div>
+    </header>
+    <main id="conteudo" tabindex="-1">
+        <section class="hero wrap" aria-labelledby="titulo">
+            <div class="hero-texto">
+                <p class="rotulo">ARQUIVO PESSOAL / VOL. 01</p>
+                <h1 id="titulo">Catálogo de<br><em>Músicas Favoritas.</em></h1>
+                <p class="hero-desc">Uma seleção pessoal de músicas de diferentes épocas e gêneros que escutei ao longo dos anos.</p>
+                <a class="btn btn-principal" href="#colecao">Explorar coleção <span aria-hidden="true">↘</span></a>
+            </div>
+            <figure class="hero-arte"><div class="disco" aria-hidden="true"><span class="selo-disco"><span>V / 01</span></span></div><figcaption>COLEÇÃO PESSOAL <span>33⅓ RPM</span></figcaption></figure>
+        </section>
+        <div class="faixa-meta"><div class="wrap"><span>05 FAIXAS</span><span>1983 — 2024</span><span>SELEÇÃO PESSOAL</span></div></div>
+        <section class="wrap secao" id="colecao" aria-labelledby="colecao-titulo">
+            <div class="secao-cab"><div><p class="rotulo">01 / COLEÇÃO</p><h2 id="colecao-titulo">Na minha playlist</h2></div><p>Escolha uma faixa para conhecer a música.</p></div>
+            <ul class="faixas">
+                <li class="faixa" data-track="pain" data-genre="Rock / Metal Alternativo" data-year="2006">
+                    <span class="numero" aria-hidden="true">01</span>
+                    <img src="https://cdn-images.dzcdn.net/images/cover/2bda9b70f023c72f8afa9e3e673abeb4/1900x1900-000000-80-0-0.jpg" alt="Capa da música Pain da banda Three Days Grace" width="300" height="300" loading="lazy" decoding="async">
+                    <div class="faixa-info"><a class="faixa-titulo" href="#pain">Pain</a><span>Three Days Grace</span></div>
+                    <span class="faixa-genero">Rock / Metal Alternativo</span><span class="faixa-ano">2006</span>
+                    <a class="link-ouvir" href="https://open.spotify.com/intl-pt/track/5PZ2cqh9Yem2g6cTSOLllz" target="_blank" rel="noopener noreferrer" aria-label="Ouvir Pain no Spotify (nova aba)">↗ <span>Spotify</span></a>
+                </li>
+                <li class="faixa" data-track="eyes-without-a-face" data-genre="New Wave / Rock" data-year="1983">
+                    <span class="numero" aria-hidden="true">02</span>
+                    <img src="https://i.scdn.co/image/ab67616d0000b273ea07dca8b4ca808c1e5b17fb" alt="Capa do álbum Rebel Yell do cantor Billy Idol" width="300" height="300" loading="lazy" decoding="async">
+                    <div class="faixa-info"><a class="faixa-titulo" href="#eyes-without-a-face">Eyes Without A Face</a><span>Billy Idol</span></div>
+                    <span class="faixa-genero">New Wave / Rock</span><span class="faixa-ano">1983</span>
+                    <a class="link-ouvir" href="https://open.spotify.com/track/0pUVeEgZuNyFzIMKp67RbS" target="_blank" rel="noopener noreferrer" aria-label="Ouvir Eyes Without A Face no Spotify (nova aba)">↗ <span>Spotify</span></a>
+                </li>
+                <li class="faixa" data-track="unknown-feelings" data-genre="Indie / Lo-fi" data-year="2024">
+                    <span class="numero" aria-hidden="true">03</span>
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_mVdPfkRL0ae5vrbKhUuhPd67fo8fEnx_GA&s" alt="Capa da música unknown feelings do artista Novulent" width="300" height="300" loading="lazy" decoding="async">
+                    <div class="faixa-info"><a class="faixa-titulo" href="#unknown-feelings">unknown feelings</a><span>Novulent</span></div>
+                    <span class="faixa-genero">Indie / Lo-fi</span><span class="faixa-ano">2024</span>
+                    <a class="link-ouvir" href="https://open.spotify.com/intl-pt/track/4zyHmSSneytuFEdU2TbU7w" target="_blank" rel="noopener noreferrer" aria-label="Ouvir unknown feelings no Spotify (nova aba)">↗ <span>Spotify</span></a>
+                </li>
+                <li class="faixa" data-track="cicatriz" data-genre="Rap Geek" data-year="2023">
+                    <span class="numero" aria-hidden="true">04</span>
+                    <img src="https://cdn-images.dzcdn.net/images/cover/b96d8febba914a0ff869aa3ac1e2445e/0x1900-000000-80-0-0.jpg" alt="Capa oficial da música Cicatriz" width="300" height="300" loading="lazy" decoding="async">
+                    <div class="faixa-info"><a class="faixa-titulo" href="#cicatriz">Cicatriz</a><span>Enygma</span></div>
+                    <span class="faixa-genero">Rap Geek</span><span class="faixa-ano">2023</span>
+                    <a class="link-ouvir" href="https://open.spotify.com/intl-pt/track/5T3sPLlsKgnyPlhiB2L2Gv" target="_blank" rel="noopener noreferrer" aria-label="Ouvir Cicatriz no Spotify (nova aba)">↗ <span>Spotify</span></a>
+                </li>
+                <li class="faixa" data-track="you-are-the-right-one" data-genre="Indie Pop" data-year="2015">
+                    <span class="numero" aria-hidden="true">05</span>
+                    <img src="https://i.scdn.co/image/ab67616d0000b2731192eb9f894b18f0de2682f1" alt="Capa do álbum Naked All The Time da banda Sports" width="300" height="300" loading="lazy" decoding="async">
+                    <div class="faixa-info"><a class="faixa-titulo" href="#you-are-the-right-one">You Are The Right One</a><span>Sports</span></div>
+                    <span class="faixa-genero">Indie Pop</span><span class="faixa-ano">2015</span>
+                    <a class="link-ouvir" href="https://open.spotify.com/intl-pt/track/2qpacEyFxmbxCpIEqZkqvC" target="_blank" rel="noopener noreferrer" aria-label="Ouvir You Are The Right One no Spotify (nova aba)">↗ <span>Spotify</span></a>
+                </li>
+            </ul>
+        </section>
+        <section class="wrap secao" id="ficha" aria-labelledby="ficha-titulo">
+            <div class="secao-cab"><div><p class="rotulo">02 / INFORMAÇÕES</p><h2 id="ficha-titulo">Ficha técnica</h2></div></div>
+            <div class="tabela-scroll" role="region" aria-label="Informações técnicas das músicas" tabindex="0">
+<table>
+        <caption>Dados das faixas da coleção</caption>
+        <thead>
         <tr>
             <th scope="col">Música</th>
             <th scope="col">Artista</th>
             <th scope="col">Gênero</th>
             <th scope="col">Ano</th>
         </tr>
+        </thead>
+        <tbody>
         <tr>
             <td>Pain</td>
             <td>Three Days Grace</td>
@@ -65,52 +109,61 @@
             <td>Indie Pop</td>
             <td>2015</td>
         </tr>
+    </tbody>
     </table>
-    </div>
-
-    <!-- detalhes e links das musicas -->
-    <h2>Detalhes das Músicas</h2>
-
-    <section id="pain">
-        <h3>Pain</h3>
+            </div>
+        </section>
+        <section class="wrap secao" id="analises" aria-labelledby="analises-titulo">
+            <div class="secao-cab"><div><p class="rotulo">03 / ENCARTE</p><h2 id="analises-titulo">Por trás das faixas</h2></div><p>Minhas análises e informações sobre cada música.</p></div>
+            <div class="encartes">
+                <article class="encarte" id="pain" style="--faixa-cor:#e58c72" aria-labelledby="pain-titulo">
+                    <div class="capa-encarte"><img src="https://cdn-images.dzcdn.net/images/cover/2bda9b70f023c72f8afa9e3e673abeb4/1900x1900-000000-80-0-0.jpg" alt="Capa da música Pain da banda Three Days Grace" width="300" height="300" loading="lazy" decoding="async"></div>
+                    <div class="encarte-texto"><p class="rotulo">FAIXA 01 / Rock / Metal Alternativo</p>
+                        <h3 id="pain-titulo">Pain</h3>
         <p><strong>Artista:</strong> Three Days Grace</p>
-        <img src="https://cdn-images.dzcdn.net/images/cover/2bda9b70f023c72f8afa9e3e673abeb4/1900x1900-000000-80-0-0.jpg" alt="Capa da música Pain da banda Three Days Grace" width="300" loading="lazy" decoding="async">
         <p><strong>Descrição:</strong> "Pain" do Three Days Grace é um hino do rock alternativo de 2006, lançado no álbum One-X. A música aborda a escolha por sentir dor emocional em vez de apatia ou entorpecimento, refletindo a luta do vocalista Adam Gontier contra o vício.</p>
-        <p><a href="https://open.spotify.com/intl-pt/track/5PZ2cqh9Yem2g6cTSOLllz" target="_blank" rel="noopener noreferrer">Ouvir Pain no Spotify</a></p>
-    </section>
-
-    <section id="eyes-without-a-face">
-        <h3>Eyes Without A Face</h3>
+        <p><a class="btn btn-spotify" href="https://open.spotify.com/intl-pt/track/5PZ2cqh9Yem2g6cTSOLllz" target="_blank" rel="noopener noreferrer">Ouvir Pain no Spotify</a></p>
+                    </div>
+                </article>
+                <article class="encarte" id="eyes-without-a-face" style="--faixa-cor:#e5a3c7" aria-labelledby="eyes-without-a-face-titulo">
+                    <div class="capa-encarte"><img src="https://i.scdn.co/image/ab67616d0000b273ea07dca8b4ca808c1e5b17fb" alt="Capa do álbum Rebel Yell do cantor Billy Idol" width="300" height="300" loading="lazy" decoding="async"></div>
+                    <div class="encarte-texto"><p class="rotulo">FAIXA 02 / New Wave / Rock</p>
+                        <h3 id="eyes-without-a-face-titulo">Eyes Without A Face</h3>
         <p><strong>Artista:</strong> Billy Idol</p>
-        <img src="https://i.scdn.co/image/ab67616d0000b273ea07dca8b4ca808c1e5b17fb" alt="Capa do álbum Rebel Yell do cantor Billy Idol" width="300" loading="lazy" decoding="async">
         <p><strong>Descrição:</strong> "Eyes Without a Face", lançada em 1984 por Billy Idol, é uma balada rock melancólica e sintetizada do álbum Rebel Yell. A música aborda vazio emocional, relacionamentos frios e a perda de identidade</p>
-        <p><a href="https://open.spotify.com/track/0pUVeEgZuNyFzIMKp67RbS" target="_blank" rel="noopener noreferrer">Ouvir Eyes Without A Face no Spotify</a></p>
-    </section>
-
-    <section id="unknown-feelings">
-        <h3>unknown feelings</h3>
+        <p><a class="btn btn-spotify" href="https://open.spotify.com/track/0pUVeEgZuNyFzIMKp67RbS" target="_blank" rel="noopener noreferrer">Ouvir Eyes Without A Face no Spotify</a></p>
+                    </div>
+                </article>
+                <article class="encarte" id="unknown-feelings" style="--faixa-cor:#9ba9dc" aria-labelledby="unknown-feelings-titulo">
+                    <div class="capa-encarte"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_mVdPfkRL0ae5vrbKhUuhPd67fo8fEnx_GA&s" alt="Capa da música unknown feelings do artista Novulent" width="300" height="300" loading="lazy" decoding="async"></div>
+                    <div class="encarte-texto"><p class="rotulo">FAIXA 03 / Indie / Lo-fi</p>
+                        <h3 id="unknown-feelings-titulo">unknown feelings</h3>
         <p><strong>Artista:</strong> Novulent</p>
-        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_mVdPfkRL0ae5vrbKhUuhPd67fo8fEnx_GA&s" alt="Capa da música unknown feelings do artista Novulent" width="300" loading="lazy" decoding="async">
         <p><strong>Descrição:</strong> Uma faixa de pegada atmosférica e arrastada, que ganhou forte notoriedade na internet por sua sonoridade introspectiva e imersiva dentro da cena indie eletrônica.</p>
-        <p><a href="https://open.spotify.com/intl-pt/track/4zyHmSSneytuFEdU2TbU7w" target="_blank" rel="noopener noreferrer">Ouvir unknown feelings no Spotify</a></p>
-    </section>
-
-    <section id="cicatriz">
-        <h3>Cicatriz</h3>
+        <p><a class="btn btn-spotify" href="https://open.spotify.com/intl-pt/track/4zyHmSSneytuFEdU2TbU7w" target="_blank" rel="noopener noreferrer">Ouvir unknown feelings no Spotify</a></p>
+                    </div>
+                </article>
+                <article class="encarte" id="cicatriz" style="--faixa-cor:#d4ae79" aria-labelledby="cicatriz-titulo">
+                    <div class="capa-encarte"><img src="https://cdn-images.dzcdn.net/images/cover/b96d8febba914a0ff869aa3ac1e2445e/0x1900-000000-80-0-0.jpg" alt="Capa oficial da música Cicatriz" width="300" height="300" loading="lazy" decoding="async"></div>
+                    <div class="encarte-texto"><p class="rotulo">FAIXA 04 / Rap Geek</p>
+                        <h3 id="cicatriz-titulo">Cicatriz</h3>
         <p><strong>Artista:</strong> Enygma</p>
-        <img src="https://cdn-images.dzcdn.net/images/cover/b96d8febba914a0ff869aa3ac1e2445e/0x1900-000000-80-0-0.jpg" alt="Capa oficial da música Cicatriz" width="300" loading="lazy" decoding="async">
         <p><strong>Descrição:</strong> Cicatriz de Enygma é um rap geek intenso que narra a trágica vida de Guts, protagonista de Berserk.</p>
-        <p><a href="https://open.spotify.com/intl-pt/track/5T3sPLlsKgnyPlhiB2L2Gv" target="_blank" rel="noopener noreferrer">Ouvir Cicatriz no Spotify</a></p>
-    </section>
-
-    <section id="you-are-the-right-one">
-        <h3>You Are The Right One</h3>
+        <p><a class="btn btn-spotify" href="https://open.spotify.com/intl-pt/track/5T3sPLlsKgnyPlhiB2L2Gv" target="_blank" rel="noopener noreferrer">Ouvir Cicatriz no Spotify</a></p>
+                    </div>
+                </article>
+                <article class="encarte" id="you-are-the-right-one" style="--faixa-cor:#9bc8ad" aria-labelledby="you-are-the-right-one-titulo">
+                    <div class="capa-encarte"><img src="https://i.scdn.co/image/ab67616d0000b2731192eb9f894b18f0de2682f1" alt="Capa do álbum Naked All The Time da banda Sports" width="300" height="300" loading="lazy" decoding="async"></div>
+                    <div class="encarte-texto"><p class="rotulo">FAIXA 05 / Indie Pop</p>
+                        <h3 id="you-are-the-right-one-titulo">You Are The Right One</h3>
         <p><strong>Artista:</strong> Sports</p>
-        <img src="https://i.scdn.co/image/ab67616d0000b2731192eb9f894b18f0de2682f1" alt="Capa do álbum Naked All The Time da banda Sports" width="300" loading="lazy" decoding="async">
         <p><strong>Descrição:</strong> "You Are The Right One", da banda Sports, é uma canção de rock lançada em 2015 no álbum Naked All the Time, que explora a vulnerabilidade e o desejo de conexão amorosa.</p>
-        <p><a href="https://open.spotify.com/intl-pt/track/2qpacEyFxmbxCpIEqZkqvC" target="_blank" rel="noopener noreferrer">Ouvir You Are The Right One no Spotify</a></p>
-    </section>
-
+        <p><a class="btn btn-spotify" href="https://open.spotify.com/intl-pt/track/2qpacEyFxmbxCpIEqZkqvC" target="_blank" rel="noopener noreferrer">Ouvir You Are The Right One no Spotify</a></p>
+                    </div>
+                </article>
+            </div>
+        </section>
     </main>
+    <footer class="rodape"><div class="wrap"><p>V. / MÚSICA <span>— Catálogo pessoal</span></p><a href="#inicio">Voltar ao início ↑</a></div></footer>
 </body>
 </html>
