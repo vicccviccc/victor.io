@@ -13,6 +13,7 @@ function filtrar() {
     let quantidade = 0;
     const ordenadas = [...faixas].sort((a,b) => {
         if (ordem.value === "nome") return a.querySelector(".faixa-titulo").textContent.localeCompare(b.querySelector(".faixa-titulo").textContent,"pt-BR");
+        if (ordem.value === "artista") return a.querySelector(".faixa-info>span").textContent.localeCompare(b.querySelector(".faixa-info>span").textContent,"pt-BR");
         if (ordem.value === "antiga") return Number(a.dataset.year)-Number(b.dataset.year);
         if (ordem.value === "recente") return Number(b.dataset.year)-Number(a.dataset.year);
         return faixas.indexOf(a)-faixas.indexOf(b);
