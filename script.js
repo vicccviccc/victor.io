@@ -30,12 +30,15 @@ function filtrar() {
         if (ordem.value === "recente") return Number(b.dataset.year)-Number(a.dataset.year);
         return faixas.indexOf(a)-faixas.indexOf(b);
     });
+    const foco = document.activeElement;
+    const mudouOrdem = ordenadas.some((faixa,i)=>lista.children[i]!==faixa);
     ordenadas.forEach(faixa => {
         const corresponde = normalizar(faixa.querySelector(".faixa-info").textContent).includes(termo) && (!genero.value || faixa.dataset.genre === genero.value) && (!soFavoritos.checked || favoritos.has(faixa.dataset.track));
         faixa.hidden = !corresponde;
         if (corresponde) quantidade++;
-        lista.append(faixa);
+        if(mudouOrdem) lista.append(faixa);
     });
+    if(mudouOrdem && foco instanceof HTMLElement && lista.contains(foco) && !foco.closest("[hidden]")) foco.focus({preventScroll:true});
     resultado.textContent = quantidade + (quantidade === 1 ? " faixa encontrada" : " faixas encontradas");
     vazio.hidden = quantidade !== 0;
 }
