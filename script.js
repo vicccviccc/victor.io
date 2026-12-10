@@ -61,3 +61,12 @@ faixas.forEach(faixa=>{
     });
 });
 atualizarFavoritos();
+
+const girar=document.querySelector(".girar-disco");
+const disco=document.querySelector(".disco");
+girar.hidden=false;
+girar.addEventListener("click",()=>{
+    const girando=disco.classList.toggle("girando");
+    girar.setAttribute("aria-pressed",String(girando));
+    girar.textContent=girando?"Parar disco":"Girar disco";
+});
