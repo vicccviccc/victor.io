@@ -60,3 +60,5 @@ body{background-image:radial-gradient(ellipse at 82% 5%,#733c6240,transparent 37
 .disco{box-shadow:0 34px 65px #0009,0 0 42px #bd78951a,inset 0 0 18px #000a}
 
 .selo-disco{border-color:#ad748b;box-shadow:0 0 0 3px #161317,0 0 16px #0005}
+
+.faixa>img{border-radius:7px;box-shadow:0 4px 12px #0004}
