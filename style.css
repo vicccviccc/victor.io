@@ -76,3 +76,5 @@ body{background-image:radial-gradient(ellipse at 82% 5%,#733c6240,transparent 37
 .capa-encarte{border-radius:8px}
 
 .tabela-scroll{border-radius:10px}td{font-variant-numeric:tabular-nums}
+
+@media(max-width:590px){.hero-arte{gap:14px}.filtros{border-radius:10px}.encarte{border-radius:10px}.faixa>img{border-radius:5px}}
