@@ -44,3 +44,5 @@ body{background-image:radial-gradient(ellipse at 80% 8%,#40303b33,transparent 35
 .hero-arte{isolation:isolate}.disco{flex:none}.selo-disco{overflow:hidden}.topo nav a{min-height:44px;display:flex;align-items:center}.btn:active{transform:translateY(1px)}.favoritar:focus-visible{outline-offset:0}.link-ouvir{min-height:44px}.encarte:target{border-color:var(--faixa-cor)}.encarte-texto>p:last-child{margin-top:16px}.sem-movimento .btn:active{transform:none}@media(prefers-reduced-motion:reduce){.btn:active{transform:none}}@media(max-width:590px){.topo-in{gap:2px;padding-block:8px}.topo nav a{min-height:44px}.faixa{grid-template-columns:18px 44px minmax(0,1fr) 88px;gap:6px}.faixa>img{width:44px;height:44px}.favoritar,.link-ouvir{width:44px;min-width:44px}.faixa-acoes{justify-content:flex-end}.hero-texto h1{overflow-wrap:anywhere}}
 
 :root{--bg:#141218;--surface:#211e28;--surface2:#2b2632;--line:#49404f;--ink:#f8f0ed;--muted:#c6b8c4;--accent:#e8aab9}
+
+body{background-image:radial-gradient(ellipse at 82% 5%,#733c6240,transparent 37%),radial-gradient(ellipse at 8% 44%,#3d365426,transparent 40%)}
