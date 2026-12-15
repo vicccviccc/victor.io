@@ -68,3 +68,5 @@ body{background-image:radial-gradient(ellipse at 82% 5%,#733c6240,transparent 37
 .favoritar{border-radius:50%}.favoritar[aria-pressed=true]{color:#f3adc3;background:#f3adc312}
 
 .link-ouvir{color:#b3dfc0}.btn-spotify{border-color:#749681;color:#b9e7c5}.btn-spotify:hover{background:#b9e7c5;color:#18251e}
+
+.filtros{border-radius:14px;box-shadow:0 8px 24px #0002}.filtros input,.filtros select{border-radius:8px}
