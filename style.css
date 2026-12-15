@@ -46,3 +46,5 @@ body{background-image:radial-gradient(ellipse at 80% 8%,#40303b33,transparent 35
 :root{--bg:#141218;--surface:#211e28;--surface2:#2b2632;--line:#49404f;--ink:#f8f0ed;--muted:#c6b8c4;--accent:#e8aab9}
 
 body{background-image:radial-gradient(ellipse at 82% 5%,#733c6240,transparent 37%),radial-gradient(ellipse at 8% 44%,#3d365426,transparent 40%)}
+
+.hero-arte::before{background:radial-gradient(ellipse,#995d7945,transparent 68%)}
